@@ -35,6 +35,9 @@
   </head>
 
   <body class="page-width-{{ settings.page_width }} card-hover-effect-{{ settings.card_hover_effect }}">
+    <video autoplay muted loop playsinline id="bg-video">
+      <source src="{{ '3dlogo.mp4' | asset_url }}" type="video/mp4">
+    </video>
     {% render 'framework-snippet' %}
     {% render 'skip-to-content-link', href: '#MainContent', text: 'accessibility.skip_to_text' %}
     <div id="header-group">
